@@ -29,14 +29,14 @@ PromptAudit open-source tools give developers and security teams local, verifiab
 Mask sensitive text in your terminal with zero installation:
 
 ```bash
-npx @promptaudit/mcp@0.2.1 mask path/to/file.txt
+npx @promptaudit/mcp@0.2.2 mask path/to/file.txt
 ```
 
 Connect to **Cursor** or **Claude Desktop**:
 
 ```bash
-npx @promptaudit/mcp@0.2.1 init --client cursor
-npx @promptaudit/mcp@0.2.1 init --client claude
+npx @promptaudit/mcp@0.2.2 init --client cursor
+npx @promptaudit/mcp@0.2.2 init --client claude
 ```
 
 ---
